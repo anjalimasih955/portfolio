@@ -23,10 +23,15 @@
 
     <section id="hero">
         <div class="container">
-            <h2>Welcome to My Portfolio </h2>
-            <h3>I'm Anjali</h3>
-            <p>I'm a passionate developer creating amazing web experiences.</p>
-            <a href="#contact" class="btn">Get in touch</a>
+            <div class="hero-content">
+                <img src="{{ url_for('static', filename='sa.png') }}" alt="Hero Image" class="hero-img">
+                <div class="hero-text">
+                    <h2>Welcome to My Portfolio </h2>
+                    <h3>I'm Anjali</h3>
+                    <p>I'm a passionate developer creating amazing web experiences.</p>
+                    <a href="#contact" class="btn">Get in touch</a>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -34,7 +39,6 @@
     <div class="container">
         <div class="about-content">
             <h2>About Me</h2>
-            <img src="{{ url_for('static', filename='pip.jpeg') }}" alt="Profile Picture" class="profile-img">
             <div class="about-text">
                 <p>Hello! I'm a web developer with a passion for creating beautiful and functional websites. I specialize in both front-end and back-end development using modern technologies like React, Node.js, and Flask.</p>
                 <p>Currently, I'm a Computer Science student, diving deep into algorithms, data structures, and software engineering principles. I’m eager to apply my academic knowledge to real-world projects and contribute to meaningful solutions through code.</p>

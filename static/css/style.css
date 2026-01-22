@@ -63,7 +63,7 @@ nav .container {
 #hero {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
-    padding: 150px 0 100px;
+    padding: 100px 0 60px;
     text-align: center;
 }
 
@@ -75,6 +75,15 @@ nav .container {
 #hero p {
     font-size: 1.2rem;
     margin-bottom: 2rem;
+}
+
+.hero-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 2rem;
 }
 
 .btn {
@@ -131,8 +140,8 @@ section h2 {
 }
 
 .profile-img {
-    width: 150px;
-    height: 150px;
+    width: 100px;
+    height: 100px;
     border-radius: 50%;
     object-fit: cover;
     margin: 0 auto 2rem;
