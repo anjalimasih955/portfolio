@@ -1,7 +1,7 @@
 # portfolio
 demo
 **HOME**
-<img width="1855" height="705" alt="image" src="https://github.com/user-attachments/assets/9dbb5a1b-918b-4695-a48d-f9b3416c316e" />
+<img width="1853" height="675" alt="image" src="https://github.com/user-attachments/assets/7fe05da6-88e6-4f13-8eea-dadf401853e6" />
 
 **ABOUT**
 <img width="1168" height="640" alt="image" src="https://github.com/user-attachments/assets/a30e2c21-e60d-4a01-92a5-ec46ad2a6142" />
