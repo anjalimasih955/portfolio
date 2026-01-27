@@ -61,8 +61,8 @@ nav .container {
 
 /* Hero Section */
 #hero {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: srgb(125, 30, 30);
+    background: linear-gradient(135deg, #5b0f17 0%, #510d0d 100%);
+    color: rgb(89, 21, 21);
     padding: 100px 0 60px;
     text-align: center;
 }
