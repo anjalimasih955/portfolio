@@ -8,7 +8,7 @@
 body {
     font-family: 'Arial', sans-serif;
     line-height: 1.6;
-    color: #701414;
+    color: #131313;
     scroll-behavior: smooth;
 }
 
@@ -20,8 +20,8 @@ body {
 
 /* Header and Navigation */
 header {
-    background-color: #6b0922;
-    color: rgb(127, 20, 20);
+    background-color: #121111;
+    color: rgb(20, 95, 209);
     padding: 1rem 0;
     position: fixed;
     width: 100%;
